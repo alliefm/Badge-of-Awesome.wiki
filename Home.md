@@ -10,7 +10,8 @@ The badge requires a wifi connection and the credentials for the wifi badge are 
 * USB cable to WeMos d1 (WeMos needs USB micro connector)
 
 Connect the WeMos module to the LED Pixel board as illustrated below, with the red wire going to the pin labeled “5V”, the white wire going to the pin labeled “G” and the green wire going to the pin labeled “D8”.
-![](https://raw.githubusercontent.com/alliefm/Badge-of-Awesome/main/Badge%20of%20Awesome%20Fritzing_bb.png = 200x)
+
+<img src="https://raw.githubusercontent.com/alliefm/Badge-of-Awesome/main/Badge%20of%20Awesome%20Fritzing_bb.png" width="800">
 
 ## Software
 * [Arduino](http://arduinio.cc/) 
