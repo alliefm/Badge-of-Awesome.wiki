@@ -1,4 +1,4 @@
-Overview
+## Overview
 This guide will allow you to control the Badge of Awesome using APIs. This guide will explain how to use APIs to change the display of the badge. 
 
 The badge requires a wifi connection and the credentials for the wifi badge are stored on the WeMos device. It will need to be updated to adjust the wifi credentials for your wifi network.  Without this connection, the badge will not display anything.
