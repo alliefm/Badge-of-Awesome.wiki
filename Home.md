@@ -61,4 +61,7 @@ The WeMos needs a wifi internet connection in order for it to operate and to lis
 Once the software for the module has been updated it will automatically restart and try to connect to the wifi network. Once connected it will show the Verizon logo on the LED panel (assuming the LED panel is connected).
 
 ## Usage
-APIs are available to change the display mode of the badge, change the diplayed text and to change the color displayed.
+APIs are available to change the display mode of the badge, change the displayed text and to change the color displayed.
+To use the APIs, follow these steps to create a new OPENAPI spec in Swagger and then use Swagger to make calls to the API.
+1. Log into swagger.com (create a new account if needed).
+1. Get the 
