@@ -73,6 +73,7 @@ To use the APIs, follow these steps to create a new OPENAPI spec in Swagger and 
 
 ## Controlling using Postman
 **Make sure you edit the API to match the badge you want to control**
+
 If your badge is labelled Badge 4 then change **verizonbadge.badge1mode/data** to **verizonbadge.badge4mode/data**
 
   Creating an account is beyond the scope of this guide, so I'll assume you already have one set up at [Postman](https://web.postman.co).
