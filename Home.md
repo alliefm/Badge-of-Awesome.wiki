@@ -71,8 +71,6 @@ To use the APIs, follow these steps to create a new OPENAPI spec in Swagger and 
 1. Click the "**Authorize**" button on the right side of the screen, and then click "Close" on the popup screen that follows. This will ensure your API request headers contain the key needed for access permission. Without this, your API call will get a 404 error.
 1. You can now send API calls using the "Try it out" functionality for each of the three APIs provided. Look for the green "**POST**" badge in the panel on the right side of the screen next to the API name (something like "verizonbadge.badge1mode/data"). There is a drop-down control to the right of the screen. Toggling this will provide a panel where you will see the "Try it out" button. Click this and try setting the value parameter to a different value however, note the documentation will specify what values are acceptable, for example, the "verizonbadge.badge1color/data" API is expecting an RGB hex value (eg #FF0000 for red and #0000FF for blue).
 
-## Usage via Postman
-
 ## Controlling using Postman
   Creating an account is beyond the scope of this guide, so I'll assume you already have one set up at [Postman](https://web.postman.co).
 #### Github
