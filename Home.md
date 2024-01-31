@@ -9,7 +9,7 @@ The badge requires a wifi connection and the credentials for the wifi badge are 
 * [Resources](#Resources)
 * [Configuration](#Configuration)
 * [Usage](#Usage)
-* [Controlling using Postman](#Resources)
+* [Controlling using Postman](#Postman)
 
 ## Hardware
 * [WeMos d1 mini](https://amzn.to/48S3g85) (or clone)
