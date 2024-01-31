@@ -4,7 +4,12 @@ This guide will allow you to control the Badge of Awesome using APIs. This guide
 The badge requires a wifi connection and the credentials for the wifi badge are stored on the WeMos device. It will need to be updated to adjust the wifi credentials for your wifi network.  Without this connection, the badge will not display anything.  You will also need to update the code for the WeMos device and the YAML file to use the corresponding values for your badge number. If you are using badge 5 you will need to make sure the WeMos code and the YAML/ OpenAPI spec refer to badge 5.  The instructions below walk through these configurations.
 
 ## Contents
-* [Hardware](##Hardware)
+* [Hardware](#Hardware)
+* [Software](#Software)
+* [Resources](#Resources)
+* [Configuration](#Configuration)
+* [Usage](#Usage)
+* [Controlling using Postman](#Resources)
 
 ## Hardware
 * [WeMos d1 mini](https://amzn.to/48S3g85) (or clone)
