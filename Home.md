@@ -74,7 +74,7 @@ To use the APIs, follow these steps to create a new OPENAPI spec in Swagger and 
 ## Controlling using Postman
   Creating an account is beyond the scope of this guide, so I'll assume you already have one set up at [Postman](https://web.postman.co).
 #### Github
-  Click on the file in this repository called [openapi2.yaml](openapi2.yaml) and look for the button on the right at the top of the code panel that says **RAW**. Click this and copy the URL of the window that loads to your clipboard. You'll need this URL to load into postman in the next steps.
+  Click on the file in this repository called [openapi2.yaml](./openapi2.yaml) and look for the button on the right at the top of the code panel that says **RAW**. Click this and copy the URL of the window that loads to your clipboard. You'll need this URL to load into postman in the next steps.
 
 #### Postman 
 - If you don't want to mess up your existing workspace create a new one: **Workspaces** in top menu then click **Create Workspace** and select API testing and call it whatever you like.
