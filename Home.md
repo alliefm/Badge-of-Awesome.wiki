@@ -70,3 +70,22 @@ To use the APIs, follow these steps to create a new OPENAPI spec in Swagger and 
 1. Edit the OpenAPI spec to change the name of the badge you are using. Look for text similar to "**verizonbadge.badge1mode**" and update every instance of the text to match your badge number. For example, if you have badge 5, you would update the code on line 24 of the OpenAPI Spec to say ""verizonbadge.badge5mode/data""
 1. Click the "**Authorize**" button on the right side of the screen, and then click "Close" on the popup screen that follows. This will ensure your API request headers contain the key needed for access permission. Without this, your API call will get a 404 error.
 1. You can now send API calls using the "Try it out" functionality for each of the three APIs provided. Look for the green "**POST**" badge in the panel on the right side of the screen next to the API name (something like "verizonbadge.badge1mode/data"). There is a drop-down control to the right of the screen. Toggling this will provide a panel where you will see the "Try it out" button. Click this and try setting the value parameter to a different value however, note the documentation will specify what values are acceptable, for example, the "verizonbadge.badge1color/data" API is expecting an RGB hex value (eg #FF0000 for red and #0000FF for blue).
+
+## Usage via Postman
+
+## Controlling using Postman
+  Creating an account is beyond the scope of this guide, so I'll assume you already have one set up at [Postman](https://web.postman.co).
+#### Github
+  Click on the file in this repository called [openapi2.yaml](openapi2.yaml) and look for the button on the right at the top of the code panel that says **RAW**. Click this and copy the URL of the window that loads to your clipboard. You'll need this URL to load into postman in the next steps.
+
+#### Postman 
+- If you don't want to mess up your existing workspace create a new one: **Workspaces** in top menu then click **Create Workspace** and select API testing and call it whatever you like.
+- Open your workspace (Postman creates a default for you called My Workspace)
+- Click Import and paste the URL you copied from GitHub above and select **Postman Collection** on the popup screen as it loads
+- Postman will import the API
+- Explore the API using the tree on the left side of the main pane.
+- To control the display mode, navigate (open) **verizonbadge.badge1mode/data**, **data** until you see **POST Change display mode...**
+- Click on **Authorization** and enter the API Key. You'll find the API key in the YAML file on GitHub - copy and paste it replacing the text `{{apiKey}}`
+- Click **Body** and replace the text `<long>` with a number between 1 to 4 for the available modes
+- Click the Send button. If it works you should see the XML sent for the POST below and a 200 OK HTTP status message
+- The other APIs work in the same manner, just ensure you put the key in the "Authorization" section and change the values to allowed values for color and text
